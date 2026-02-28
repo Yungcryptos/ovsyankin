@@ -1,0 +1,4 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>
+<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#ffcf6e'/><stop offset='0.6' stop-color='#c7491a'/><stop offset='1' stop-color='#2a0d08'/></linearGradient></defs>
+<rect width='600' height='600' fill='#090909'/><circle cx='210' cy='250' r='180' fill='url(#g)' opacity='0.9'/><circle cx='390' cy='370' r='170' fill='#d7551f' opacity='0.48'/><text x='40' y='540' fill='white' font-size='56' font-family='Inter,Arial'>AMBER NOISE</text>
+</svg>

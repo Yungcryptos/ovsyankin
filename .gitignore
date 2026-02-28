@@ -1,0 +1,4 @@
+node_modules/
+data/comments.db
+npm-debug.log*
+.DS_Store
