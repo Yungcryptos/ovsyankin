@@ -1,0 +1,96 @@
+{
+  "artist": "Ovsyankin",
+  "latestReleaseId": "amber-noise",
+  "sections": [
+    {"id": "albums", "name": "Альбомы"},
+    {"id": "singles", "name": "Синглы"},
+    {"id": "features", "name": "Участие на релизах"},
+    {"id": "balut", "name": "Balut"},
+    {"id": "mc-na100yashiy", "name": "MC Na100ящий"},
+    {"id": "merch", "name": "Мерч"}
+  ],
+  "releases": [
+    {
+      "id": "amber-noise",
+      "title": "Amber Noise",
+      "type": "album",
+      "section": "albums",
+      "year": "2025",
+      "description": "Мрачный абстрактный рэп с тёплой аналоговой фактурой.",
+      "cover": "/assets/cover-amber.svg",
+      "tracks": [
+        {"id": "an-1", "title": "Тёплый Сигнал", "duration": "3:08", "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"},
+        {"id": "an-2", "title": "Глубина Дыма", "duration": "2:54", "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"},
+        {"id": "an-3", "title": "Пульс Района", "duration": "3:31", "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"}
+      ]
+    },
+    {
+      "id": "red-fragments",
+      "title": "Red Fragments",
+      "type": "single",
+      "section": "singles",
+      "year": "2024",
+      "description": "Острый и минималистичный трек на грани spoken word.",
+      "cover": "/assets/cover-red.svg",
+      "tracks": [
+        {"id": "rf-1", "title": "Red Fragments", "duration": "2:42", "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"}
+      ]
+    },
+    {
+      "id": "night-architecture",
+      "title": "Night Architecture",
+      "type": "feature",
+      "section": "features",
+      "year": "2024",
+      "description": "Гостевой куплет в коллаборации с электронным продюсером.",
+      "cover": "/assets/cover-night.svg",
+      "tracks": [
+        {"id": "na-1", "title": "Night Architecture", "duration": "3:17", "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"}
+      ]
+    },
+    {
+      "id": "balut-signal",
+      "title": "Balut: Signal Methods",
+      "type": "side-project",
+      "section": "balut",
+      "year": "2023",
+      "description": "Сайд-проект Balut — резкие ритмы и экспериментальная подача.",
+      "cover": "/assets/cover-balut.svg",
+      "tracks": [
+        {"id": "bs-1", "title": "Signal Methods", "duration": "2:28", "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3"}
+      ]
+    },
+    {
+      "id": "na100-city",
+      "title": "MC Na100ящий: City Echo",
+      "type": "side-project",
+      "section": "mc-na100yashiy",
+      "year": "2022",
+      "description": "Ироничный и плотный сайд-проект с городской эстетикой.",
+      "cover": "/assets/cover-city.svg",
+      "tracks": [
+        {"id": "nc-1", "title": "City Echo", "duration": "3:04", "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3"}
+      ]
+    }
+  ],
+  "merch": [
+    {
+      "title": "Худи Amber Gradient",
+      "price": "4 990 ₽",
+      "image": "/assets/merch-hoodie.svg",
+      "url": "https://example.com/distributor/ovsyankin-hoodie"
+    },
+    {
+      "title": "Футболка Night Pulse",
+      "price": "2 490 ₽",
+      "image": "/assets/merch-tee.svg",
+      "url": "https://example.com/distributor/ovsyankin-tee"
+    },
+    {
+      "title": "Постер Signal",
+      "price": "1 290 ₽",
+      "image": "/assets/merch-poster.svg",
+      "url": "https://example.com/distributor/ovsyankin-poster"
+    }
+  ]
+}
